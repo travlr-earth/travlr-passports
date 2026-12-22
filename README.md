@@ -1,6 +1,6 @@
 # travlr-passports
 
-258 passport covers in one style (440 by 616 and 160 by 224 pixels, WebP). Each cover links to its visa page on [TRAVLR](https://www.travlr.earth).
+257 passport covers in one style (440 by 616 and 160 by 224 pixels, WebP). Each cover links to its visa page on [TRAVLR](https://www.travlr.earth).
 
 ## Contents
 
