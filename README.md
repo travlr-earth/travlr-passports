@@ -2,7 +2,7 @@
 
 **[Browse the gallery](https://travlr-earth.github.io/travlr-passports/)** · [TRAVLR](https://www.travlr.earth) · Licence: [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)
 
-258 passport covers in one style (440 by 616 and 160 by 224 pixels, WebP). Each cover links to its visa page on [TRAVLR](https://www.travlr.earth).
+255 passport covers in one style (440 by 616 and 160 by 224 pixels, WebP). Each cover links to its visa page on [TRAVLR](https://www.travlr.earth).
 
 ## Contents
 
@@ -13,7 +13,7 @@
 
 ## Licence
 
-The drawing (booklet, spine, lettering, layout) is [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). Credit TRAVLR, link to the cover's page (see `data/credits.csv`) and share adaptations under the same licence.
+The drawing (booklet, spine, lettering, layout) is [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). Credit TRAVLR, link to the cover's page (see `data/credits.csv`) and to the licence and share adaptations under the same licence.
 
 Each cover embeds a national emblem from Wikimedia Commons, recoloured as a gold duotone. The emblem keeps its own licence, listed in `docs/credits.html` and `data/credits.csv`: public domain, CC0, CC BY, CC BY-SA 3.0 or CC BY-SA 4.0. If you reuse a cover, follow the emblem's terms as well.
 
