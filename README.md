@@ -2,7 +2,7 @@
 
 **[Browse the gallery](https://travlr-earth.github.io/travlr-passports/)** · [TRAVLR](https://www.travlr.earth) · Licence: [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)
 
-257 passport covers in one style (440 by 616 and 160 by 224 pixels, WebP). Each cover links to its visa page on [TRAVLR](https://www.travlr.earth).
+258 passport covers in one style (440 by 616 and 160 by 224 pixels, WebP). Each cover links to its visa page on [TRAVLR](https://www.travlr.earth).
 
 ## Contents
 
