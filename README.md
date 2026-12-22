@@ -22,3 +22,7 @@ Each cover embeds a national emblem from Wikimedia Commons, recoloured as a gold
 - These are unofficial illustrations, not government documents, and they do not imply endorsement by any government.
 - Many national emblems are free of copyright but restricted in use by national law. Check the rules of the country concerned before using one in a way that could suggest official status.
 - Oman is not included.
+
+## TRAVLR name and logo
+
+The TRAVLR name, wordmark and icons used on this gallery are trade marks of TRAVLR. They are not covered by the CC BY-SA 4.0 licence of this repository.
