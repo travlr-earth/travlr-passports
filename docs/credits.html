@@ -8,25 +8,53 @@
 <link rel="canonical" href="https://travlr-earth.github.io/travlr-passports/credits.html">
 <meta name="robots" content="index,follow">
 <style>
-:root{color-scheme:light dark;--bg:#fff;--fg:#1a1a1a;--mut:#666;--line:#e3e3e3;--acc:#c93c43}
-@media(prefers-color-scheme:dark){:root{--bg:#161616;--fg:#eee;--mut:#9a9a9a;--line:#2e2e2e;--acc:#ff8a8f}}
-*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--fg);font:16px/1.55 system-ui,-apple-system,Segoe UI,Inter,sans-serif}
-main{max-width:1100px;margin:0 auto;padding:32px 20px 64px}h1{font-size:2rem;margin:0 0 8px}h2{margin-top:40px}
-a{color:var(--acc)}p.lead{color:var(--mut);max-width:62ch}code,pre{font:13px/1.5 ui-monospace,Menlo,monospace}
-pre{background:rgba(127,127,127,.12);padding:12px;border-radius:8px;overflow:auto}
-.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(190px,1fr));gap:16px;margin-top:20px}
-.card{border:1px solid var(--line);border-radius:10px;padding:10px;font-size:14px}
-.card img{width:100%;height:auto;display:block;border-radius:4px}.card a.n{display:block;margin-top:8px;font-weight:600;text-decoration:none}
-details{margin-top:6px;color:var(--mut)}summary{cursor:pointer}details code{display:block;word-break:break-all;margin-top:4px}
-table{border-collapse:collapse;width:100%;font-size:14px}td,th{border-bottom:1px solid var(--line);padding:6px 8px;text-align:left;vertical-align:top}
-footer{margin-top:48px;color:var(--mut);font-size:14px}
+@font-face{font-family:Inter;font-weight:100 900;font-display:swap;src:url(inter.woff2) format("woff2")}
+@font-face{font-family:Inter;font-weight:100 900;font-display:swap;src:url(inter-ext.woff2) format("woff2");unicode-range:U+0100-02BA,U+1E00-1E9F,U+2020,U+20A0-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF}
+:root{color-scheme:light dark;--bg:#FBF9F6;--band:#F1EDE6;--card:#FEFEFC;--fg:#1A1A18;--mut:#5c5a55;--line:#e2ddd3;--acc:#c0383f;--btn:#1A1A18;--btnfg:#fff}
+@media(prefers-color-scheme:dark){:root{--bg:#222;--band:#0D0E13;--card:#2a2a2a;--fg:#EEE;--mut:#b9b9b9;--line:#3d3d3d;--acc:#FF7C7C;--btn:#fff;--btnfg:#111}}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--fg);font:16px/1.6 Inter,system-ui,-apple-system,Segoe UI,sans-serif}
+a{color:inherit;text-underline-offset:3px}a:hover{color:var(--acc)}
+.wrap{max-width:1180px;margin:0 auto;padding:0 20px}
+.top{border-bottom:1px solid var(--line)}.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:64px}
+.brand{font-weight:900;letter-spacing:.02em;font-size:1.3rem;text-decoration:none}.top nav{display:flex;gap:20px;font-size:14px;font-weight:600}.top nav a{text-decoration:none}
+.hero{background:var(--band);text-align:center;padding:64px 0 56px}
+.label{margin:0 0 12px;font-size:12px;font-weight:800;letter-spacing:.14em;text-transform:uppercase;color:var(--acc)}
+h1{font-size:clamp(2rem,5vw,3.25rem);line-height:1.1;margin:0}h2{font-size:1.6rem;line-height:1.2;margin:64px 0 16px}
+.lead{max-width:60ch;margin:18px auto 0;color:var(--mut)}
+.actions{display:flex;flex-wrap:wrap;justify-content:center;gap:12px;margin-top:28px}
+.btn{display:inline-block;padding:11px 24px;border-radius:999px;border:1px solid var(--line);font-weight:700;font-size:15px;text-decoration:none}
+.btn.primary{background:var(--btn);border-color:var(--btn);color:var(--btnfg)}.btn.primary:hover{color:var(--btnfg);opacity:.88}
+.bar{position:sticky;top:0;z-index:2;background:var(--bg);border-bottom:1px solid var(--line);padding:14px 0}
+.bar .wrap{display:flex;align-items:center;gap:16px}
+.bar input{flex:1;min-width:0;max-width:420px;font:inherit;color:inherit;background:var(--card);border:1px solid var(--line);border-radius:999px;padding:10px 18px}
+.bar output{font-size:14px;color:var(--mut)}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(var(--tile,200px),1fr));gap:16px;padding-top:24px}
+.card{display:flex;flex-direction:column;min-width:0;background:var(--card);border:1px solid var(--line);border-radius:16px;padding:12px;transition:transform .2s,border-color .2s}
+.card[hidden]{display:none}.card:hover,.card:focus-within{transform:translateY(-3px);border-color:var(--acc)}
+.card img{width:100%;height:auto;display:block;border-radius:8px}
+.card a.n{display:block;margin:10px 2px 0;font-weight:700;font-size:14px;text-decoration:none;line-height:1.35}
+.row{display:flex;flex-wrap:wrap;gap:6px;margin-top:auto;padding-top:10px}
+.row button,.row a{font:600 12px/1 Inter,system-ui,sans-serif;color:inherit;background:transparent;border:1px solid var(--line);border-radius:999px;padding:7px 11px;cursor:pointer;text-decoration:none}
+.row button:hover,.row a:hover{border-color:var(--acc)}
+details{margin-top:8px;font-size:11px;color:var(--mut)}details:not([open]){display:none}details code{display:block;word-break:break-all}
+:focus-visible{outline:2px solid var(--acc);outline-offset:2px}
+.none{padding:40px 0;text-align:center;color:var(--mut)}
+code,pre{font:13px/1.6 ui-monospace,Menlo,Consolas,monospace}
+pre{background:var(--band);border:1px solid var(--line);padding:16px;border-radius:12px;white-space:pre-wrap;overflow-wrap:anywhere}
+.prose{max-width:72ch}
+main.wrap>h1{margin-top:40px}main.wrap>.lead{margin-left:0;margin-bottom:24px}td:not(:nth-child(3)),th{overflow-wrap:normal!important}
+.table{overflow-x:auto}table{border-collapse:collapse;width:100%;font-size:14px}td,th{border-bottom:1px solid var(--line);padding:9px 10px;text-align:left;vertical-align:top;overflow-wrap:anywhere}
+footer{margin-top:64px;border-top:1px solid var(--line);color:var(--mut);font-size:14px;padding:24px 0 48px}
+@media(max-width:600px){.grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.card{padding:8px}.top nav a.opt{display:none}}
 </style>
 </head>
 <body>
-<main>
+<header class="top"><div class="wrap"><a class="brand" href="https://www.travlr.earth">TRAVLR</a><nav><a href="./">All covers</a><a class="opt" href="https://www.travlr.earth/explore">Open Atlas</a><a href="https://www.travlr.earth">Visit TRAVLR</a></nav></div></header>
+
+<main class="wrap">
 <h1>Emblem credits</h1>
 <p class="lead">Each passport cover contains a country emblem from Wikimedia Commons, recoloured in gold. The emblem keeps its original licence. The cover as a whole is licensed CC BY-SA 4.0 by TRAVLR.</p>
-<table><thead><tr><th>Country</th><th>Emblem file</th><th>Author</th><th>Licence</th></tr></thead><tbody>
+<div class="table"><table><thead><tr><th>Country</th><th>Emblem file</th><th>Author</th><th>Licence</th></tr></thead><tbody>
 <tr><td>Afghanistan</td><td><a href="https://commons.wikimedia.org/wiki/File:Arms_of_the_Islamic_Emirate_of_Afghanistan.svg">Arms of the Islamic Emirate of Afghanistan.svg</a></td><td></td><td>Public domain</td></tr>
 <tr><td>Albania</td><td><a href="https://commons.wikimedia.org/wiki/File:Coat_of_arms_of_Albania.svg">Coat of arms of Albania.svg</a></td><td>Government of Albania</td><td>Public domain</td></tr>
 <tr><td>Algeria</td><td><a href="https://commons.wikimedia.org/wiki/File:National_Emblem_of_Algeria_(bronze_effect).svg">National Emblem of Algeria (bronze effect).svg</a></td><td>Original: Government of Algeria Vector: User:SilverBullet X .</td><td>Public domain</td></tr>
@@ -270,8 +298,8 @@ footer{margin-top:48px;color:var(--mut);font-size:14px}
 <tr><td>Zambia</td><td><a href="https://commons.wikimedia.org/wiki/File:Coat_of_arms_of_Zambia.svg">Coat of arms of Zambia.svg</a></td><td>FXXX</td><td>Public domain</td></tr>
 <tr><td>Zimbabwe</td><td><a href="https://commons.wikimedia.org/wiki/File:Coat_of_arms_of_Zimbabwe.svg">Coat of arms of Zimbabwe.svg</a></td><td>FischX , Meul</td><td>Public domain</td></tr>
 <tr><td>Åland Islands</td><td><a href="https://commons.wikimedia.org/wiki/File:Coat_of_arms_of_%C3%85land.svg">Coat of arms of Åland.svg</a></td><td>Ahti Hammar, 1962</td><td>Public domain</td></tr>
-</tbody></table>
-<footer><p><a href="index.html">Back to the covers</a> | <a href="https://www.travlr.earth">TRAVLR</a></p></footer>
+</tbody></table></div>
+<footer class="wrap"><p><a href="index.html">Back to the covers</a> | <a href="https://www.travlr.earth">TRAVLR</a></p></footer>
 </main>
 </body>
 </html>
